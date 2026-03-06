@@ -1,20 +1,76 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Making Online Bookings Easy</title>
-  </head>
-  <body>
-    <h1>Booking Bee!</h1>
-    <p>This is my first webpage using HTML.</p>
-  </body>
-</html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>Booking Bee | Making Online Bookings Easy</title>
+</head>
+<body>
 
-<h1>Booking Bee!</h1>
-<p> Making online bookings easy and efficient</p>
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <strong>Booking Bee 🐝</strong>
+            </div>
+            <nav>
+                <a href="#">Sign In</a>
+            </nav>
+        </div>
+    </header>
 
-<h3>Our Booking Services</h3>
-<ul>
-  <li>Consultation Calls</li>
-  <li>Room Rentals</li>
-  <li>Event Signups</li>
-</ul>
+    <section class="hero">
+        <h1>Find your table for any occasion</h1>
+        
+        <div class="form-container">
+            <form action="/submit" method="get" class="booking-search">
+                <input type="date" id="date" name="date" required>
+                
+                <select id="time" name="time">
+                    <option value="19:00">7:00 PM</option>
+                    <option value="19:30">7:30 PM</option>
+                    <option value="20:00">8:00 PM</option>
+                </select>
+                
+                <select id="party-size" name="party">
+                    <option value="2">2 people</option>
+                    <option value="4">4 people</option>
+                    <option value="6">6 people</option>
+                </select>
+                
+                <button type="submit">Let's go</button>
+            </form>
+        </div>
+    </section>
+
+    <main class="content-area">
+        <hr>
+        <h2>Our Booking Services</h2>
+        <p>Booking Bee provides <em>efficient</em> solutions for your needs.</p>
+        
+        <div class="services-flex">
+            <ul class="services-list">
+                <li><strong>Consultation Calls</strong> - Speak with experts.</li>
+                <li><strong>Room Rentals</strong> - Book professional spaces.</li>
+                <li><strong>Event Signups</strong> - Join our community events.</li>
+            </ul>
+            
+            <div class="image-box">
+                <img src="https://via.placeholder.com/300x200" alt="Professional booking office space">
+            </div>
+        </div>
+
+        <hr>
+        
+        <section class="contact-section">
+            <h3>Need Help?</h3>
+            <p>Email us or check our <a href="#">Help Center</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Booking Bee. Built by GenSSU.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: #2d333f;
+    line-height: 1.6;
+}
+
+/* Header & Nav */
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #d8d9db;
+    padding: 15px 0;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo strong {
+    font-size: 1.5rem;
+    color: #2d333f;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2d333f;
+    font-weight: 600;
+}
+
+/* Hero & Booking Bar */
+.hero {
+    background-color: #f1f2f4;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.booking-search {
+    background: white;
+    padding: 20px;
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.booking-search input, .booking-search select {
+    padding: 12px;
+    border: 1px solid #d8d9db;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.booking-search button {
+    background-color: #da3743; /* OpenTable Red */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.booking-search button:hover {
+    background-color: #a82a33;
+}
+
+/* Content Area */
+.content-area {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.services-flex {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #2d333f;
+    color: white;
+    margin-top: 50px;
+}
