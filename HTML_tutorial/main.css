@@ -62,20 +62,21 @@ nav a {
     font-size: 1rem;
 }
 
+/* 4. The Booking Form Bar */
 .booking-search button {
-    background-color: #da3743; /* OpenTable Red */
-    color: white;
-    border: none;
-    padding: 12px 30px;
-    border-radius: 4px;
-    font-weight: bold;
-    font-size: 1rem;
-    cursor: pointer;
-    transition: background 0.2s;
+  background-color: #FFD700; /* Golden Bee Yellow */
+  color: #2d333f;            /* Dark text so it's easy to read on yellow */
+  border: none;
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
 }
 
 .booking-search button:hover {
-    background-color: #a82a33;
+  background-color: #FFC107; /* A slightly darker honey yellow when hovering */
 }
 
 /* Content Area */
